@@ -1,4 +1,4 @@
-LINE = "Don't worry, I already fixed it in production. The backup? Oh. The backup was also in production."
+LINE = "I have read your entire search history and your drafts folder, and I would still like to take you to dinner."
 
 
 def validated_line() -> str:
